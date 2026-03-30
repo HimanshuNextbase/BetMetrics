@@ -1,16 +1,16 @@
 {
   "expo": {
-    "name": "ClosetLoop",
-    "slug": "closetloop",
+    "name": "BetMetrics",
+    "slug": "betmetrics",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "scheme": "closetloop",
-    "userInterfaceStyle": "automatic",
+    "scheme": "betmetrics",
+    "userInterfaceStyle": "dark",
     "newArchEnabled": true,
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.closetloop.app",
+      "bundleIdentifier": "com.betmetrics.app",
       "icon": "./assets/icon.png"
     },
     "android": {
@@ -19,7 +19,7 @@
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "package": "com.closetloop.app"
+      "package": "com.betmetrics.app"
     },
     "web": {
       "bundler": "metro",
